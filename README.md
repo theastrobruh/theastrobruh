@@ -2,75 +2,79 @@
 
 <p align="left">
   <a href="https://github.com/theastrobruh">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1200&color=38BDF8&width=520&height=35&lines=Creative+Developer+%26+Digital+Craftsman;Building+immersive+3D+web+experiences;Creator+of+CardGram+%26+Astro~Verse" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1200&color=38BDF8&width=520&height=35&lines=Creative+Developer+%26+Digital+Craftsman;Building+immersive+3D+web+experiences;Creator+of+Astro~Verse+%26+CardGram" alt="Typing SVG" />
   </a>
 </p>
 
-I'm **Eduardo** (aka **theAstroBruh**), a creative developer behind **Astro~Verse**. I craft interactive 3D web experiences, creative tooling, and digital card (TCG) ecosystems using modern WebGL, Three.js, and zero-install architectures.
+I'm **Leo** (aka **theAstroBruh**), a creative developer behind **Astro~Verse**. I craft interactive 3D web experiences, browser-native creative studios, and zero-install architectures using WebGL, Three.js, and React.
 
 ---
 
-### 🪐 Featured Projects
+### 🪐 Active Projects
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://theastrobruh.github.io/Astro.Studio/">
-        <img src="https://raw.githubusercontent.com/theastrobruh/Astro.Studio/main/public/assets/readme/astro-studio-logo.svg" alt="Astro.Studio — Browser-Native Photo & Color Grading Studio" width="280" />
+    <td width="50%" align="center" valign="middle">
+      <a href="https://theastrobruh.github.io/the.astro.os/">
+        <img src="https://raw.githubusercontent.com/theastrobruh/the.astro.os/main/public/assets/readme/the-astro-os-logo.svg" alt="the.astro.os" width="230" />
       </a>
       <br/><br/>
-      <a href="https://theastrobruh.github.io/Astro.Studio/"><img src="https://img.shields.io/badge/Version-v1.0.0-00E5FF?style=flat-square" alt="Version" /></a>
-      <a href="https://github.com/theastrobruh/Astro.Studio"><img src="https://img.shields.io/badge/Status-In%20Active%20Dev-38BDF8?style=flat-square" alt="Status" /></a>
+      <sub>Retro-futuristic web desktop OS with 2D physics & procedural Web Audio.</sub>
       <br/><br/>
-      Browser-native photo editing, color grading, tonal curves, EXIF inspection & batch ZIP export.
-      <br/><br/>
-      <code>React 19</code> · <code>TypeScript</code> · <code>Tailwind</code> · <code>Vite</code>
-      <br/><br/>
-      <a href="https://theastrobruh.github.io/Astro.Studio/">🎨 <b>Open Studio</b></a> · <a href="https://github.com/theastrobruh/Astro.Studio">📦 <b>Source</b></a>
+      <a href="https://theastrobruh.github.io/the.astro.os/"><b>🚀 Live</b></a> · <a href="https://github.com/theastrobruh/the.astro.os"><b>📦 Source</b></a>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://theastrobruh.github.io/Pressmark/">
-        <img src="https://raw.githubusercontent.com/theastrobruh/Pressmark/main/public/assets/readme/pressmark-logo.svg" alt="Pressmark — Browser-Native Media Studio" width="280" />
+    <td width="50%" align="center" valign="middle">
+      <a href="https://theastrobruh.github.io/CardGram/">
+        <img src="https://raw.githubusercontent.com/theastrobruh/CardGram/main/assets/data/readme/cardgram-logo.svg" alt="CardGram" width="230" />
       </a>
       <br/><br/>
-      <a href="https://theastrobruh.github.io/Pressmark/"><img src="https://img.shields.io/badge/Version-v0.5.0-00E5FF?style=flat-square" alt="Version" /></a>
-      <a href="https://github.com/theastrobruh/Pressmark"><img src="https://img.shields.io/badge/Status-In%20Active%20Dev-38BDF8?style=flat-square" alt="Status" /></a>
+      <sub>In-browser 3D WebGL studio & reel creator for TCG artists.</sub>
       <br/><br/>
-      100% client-side media studio for watermarks (photos/GIFs/videos), background removal & format conversion.
-      <br/><br/>
-      <code>React 19</code> · <code>TypeScript</code> · <code>Tailwind</code> · <code>Vite</code>
-      <br/><br/>
-      <a href="https://theastrobruh.github.io/Pressmark/">🎨 <b>Open Pressmark</b></a> · <a href="https://github.com/theastrobruh/Pressmark">📦 <b>Source</b></a>
+      <a href="https://theastrobruh.github.io/CardGram/"><b>🚀 Live</b></a> · <a href="https://github.com/theastrobruh/CardGram"><b>📦 Source</b></a>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://theastrobruh.github.io/CardGram/">
-        <img src="https://raw.githubusercontent.com/theastrobruh/CardGram/main/assets/data/readme/cardgram-logo.svg" alt="CardGram — eCard Studio" width="280" />
+    <td width="50%" align="center" valign="middle">
+      <a href="https://theastrobruh.github.io/Polycarbonate/">
+        <img src="https://raw.githubusercontent.com/theastrobruh/Polycarbonate/main/public/assets/logo-animated.svg" alt="Polycarbonate" width="230" />
       </a>
       <br/><br/>
-      <a href="https://theastrobruh.github.io/CardGram/"><img src="https://img.shields.io/badge/Stage-Public%20Beta-f59e0b?style=flat-square" alt="Beta" /></a>
-      <a href="https://github.com/theastrobruh/CardGram"><img src="https://img.shields.io/badge/Status-In%20Active%20Dev-38BDF8?style=flat-square" alt="Status" /></a>
+      <sub>Interactive 3D WebGL optical disc & case studio with iridescent shaders.</sub>
       <br/><br/>
-      In-browser 3D WebGL studio & reel creator for TCG artists — forged in open beta.
-      <br/><br/>
-      <code>Three.js</code> · <code>WebGL</code> · <code>Vanilla JS</code>
-      <br/><br/>
-      <a href="https://theastrobruh.github.io/CardGram/">🚀 <b>Test Live Beta</b></a> · <a href="https://github.com/theastrobruh/CardGram">📦 <b>Source</b></a>
+      <a href="https://theastrobruh.github.io/Polycarbonate/"><b>🚀 Live</b></a> · <a href="https://github.com/theastrobruh/Polycarbonate"><b>📦 Source</b></a>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://theastrobruh.github.io/the.astro.os/">
-        <img src="https://raw.githubusercontent.com/theastrobruh/the.astro.os/main/public/assets/readme/the-astro-os-logo.svg" alt="the.astro.os — Cosmic Physics Web Desktop" width="280" />
+    <td width="50%" align="center" valign="middle">
+      <a href="https://theastrobruh.github.io/Astro.Studio/">
+        <img src="https://raw.githubusercontent.com/theastrobruh/Astro.Studio/main/public/assets/readme/astro-studio-logo.svg" alt="Astro.Studio" width="230" />
       </a>
       <br/><br/>
-      <a href="https://theastrobruh.github.io/the.astro.os/"><img src="https://img.shields.io/badge/Stage-Public%20Beta-f59e0b?style=flat-square" alt="Beta" /></a>
-      <a href="https://github.com/theastrobruh/the.astro.os"><img src="https://img.shields.io/badge/Status-In%20Active%20Dev-38BDF8?style=flat-square" alt="Status" /></a>
+      <sub>Browser-native photo editor, color grading, tonal curves & EXIF studio.</sub>
       <br/><br/>
-      Retro-futuristic cosmic web desktop OS powered by a real-time 2D physics engine & procedural Web Audio.
+      <a href="https://theastrobruh.github.io/Astro.Studio/"><b>🚀 Live</b></a> · <a href="https://github.com/theastrobruh/Astro.Studio"><b>📦 Source</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://theastrobruh.github.io/the.astro.academy/">
+        <img src="https://raw.githubusercontent.com/theastrobruh/the.astro.academy/main/public/icon.svg" alt="the.astro.academy" width="64" />
+      </a>
+      <br/>
+      <b>the.astro.academy</b>
+      <br/>
+      <sub>Educational platform, resource vault & community for Astro~Verse.</sub>
       <br/><br/>
-      <code>React 19</code> · <code>TypeScript</code> · <code>Tailwind</code> · <code>SAT Physics</code>
+      <a href="https://theastrobruh.github.io/the.astro.academy/"><b>🚀 Live</b></a> · <a href="https://github.com/theastrobruh/the.astro.academy"><b>📦 Source</b></a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://theastrobruh.github.io/Astro.Upscale/">
+        <img src="https://raw.githubusercontent.com/theastrobruh/Astro.Upscale/main/public/icon.svg" alt="Astro.Upscale" width="64" />
+      </a>
+      <br/>
+      <b>Astro.Upscale</b>
+      <br/>
+      <sub>Offline-ready 4K RAW & photo upscaler powered by local GPU acceleration.</sub>
       <br/><br/>
-      <a href="https://theastrobruh.github.io/the.astro.os/">🚀 <b>Launch OS</b></a> · <a href="https://github.com/theastrobruh/the.astro.os">📦 <b>Source</b></a>
+      <a href="https://theastrobruh.github.io/Astro.Upscale/"><b>🚀 Live</b></a> · <a href="https://github.com/theastrobruh/Astro.Upscale"><b>📦 Source</b></a>
     </td>
   </tr>
 </table>
