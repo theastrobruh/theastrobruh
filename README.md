@@ -10,6 +10,47 @@ I'm **Leo** (aka **theAstroBruh**), a creative developer behind **Astro~Verse**.
 
 ---
 
+### 📊 Skills & Stats
+
+<sub>Hybrid between a creative developer and a content creator — blending design, video editing, and AI engineering. (<a href="https://theastrobruh.github.io/bio-hub/">View interactive Bio-Hub</a>)</sub>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>🎨 Design & Video</b>
+      <br/><br/>
+      <code>Adobe Photoshop</code><br/>
+      <code>████████░░</code> <b>8/10</b><br/><br/>
+      <code>Sony Vegas</code><br/>
+      <code>████████░░</code> <b>8/10</b><br/><br/>
+      <code>Adobe Premiere</code><br/>
+      <code>██████░░░░</code> <b>6/10</b><br/><br/>
+      <code>After Effects</code><br/>
+      <code>██████░░░░</code> <b>6/10</b>
+    </td>
+    <td width="33%" valign="top">
+      <b>💻 Coding Stack</b>
+      <br/><br/>
+      <code>Python</code><br/>
+      <code>██████░░░░</code> <b>6/10</b><br/><br/>
+      <code>HTML5 / CSS3</code><br/>
+      <code>█████░░░░░</code> <b>5/10</b><br/><br/>
+      <code>JavaScript (ES6+)</code><br/>
+      <code>█████░░░░░</code> <b>5/10</b>
+    </td>
+    <td width="33%" valign="top">
+      <b>🤖 AI Engineering</b>
+      <br/><br/>
+      <code>Image Gen</code> <sub>(Flux, MJ, NanoBanana)</sub><br/>
+      <code>█████████░</code> <b>9/10</b><br/><br/>
+      <code>LLMs</code> <sub>(Gemini, Claude, GPT, DeepSeek)</sub><br/>
+      <code>████████░░</code> <b>8/10</b>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### 🪐 Active Projects
 
 <table>
