@@ -12,11 +12,20 @@ I'm **Leo** (aka **theAstroBruh**), a creative developer behind **Astro~Verse**.
 
 ### 📊 Skills & Stats · <sub>[Bio-Hub ↗](https://theastrobruh.github.io/bio-hub/)</sub>
 
-| Area | Stack & Proficiency |
-| :--- | :--- |
-| 🎨 **Design & Video** | `Photoshop` **80%** · `Sony Vegas` **80%** · `Premiere` **60%** · `After Effects` **60%** |
-| 💻 **Coding Stack** | `Python` **60%** · `HTML5 / CSS3` **50%** · `JavaScript (ES6+)` **50%** |
-| 🤖 **AI Engineering** | `Image Gen` *(Flux, MJ, NanoBanana)* **90%** · `LLMs` *(Gemini, Claude, GPT, DeepSeek)* **80%** |
+**🎨 Design & Video**  
+![Photoshop](https://img.shields.io/badge/Photoshop-8%2F10-0D1117?style=flat-square&labelColor=1F2937&color=38BDF8)
+![Sony Vegas](https://img.shields.io/badge/Sony_Vegas-8%2F10-0D1117?style=flat-square&labelColor=1F2937&color=38BDF8)
+![Premiere](https://img.shields.io/badge/Premiere-6%2F10-0D1117?style=flat-square&labelColor=1F2937&color=0284C7)
+![After Effects](https://img.shields.io/badge/After_Effects-6%2F10-0D1117?style=flat-square&labelColor=1F2937&color=0284C7)
+
+**💻 Coding Stack**  
+![Python](https://img.shields.io/badge/Python-6%2F10-0D1117?style=flat-square&labelColor=1F2937&color=0284C7)
+![HTML5 & CSS3](https://img.shields.io/badge/HTML5_%2F_CSS3-5%2F10-0D1117?style=flat-square&labelColor=1F2937&color=0369A1)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-5%2F10-0D1117?style=flat-square&labelColor=1F2937&color=0369A1)
+
+**🤖 AI Engineering**  
+![Image Gen](https://img.shields.io/badge/Image_Gen_(Flux%2C_MJ%2C_NanoBanana)-9%2F10-0D1117?style=flat-square&labelColor=1F2937&color=2DD4BF)
+![LLMs](https://img.shields.io/badge/LLMs_(Gemini%2C_Claude%2C_GPT%2C_DeepSeek)-8%2F10-0D1117?style=flat-square&labelColor=1F2937&color=38BDF8)
 
 ---
 
