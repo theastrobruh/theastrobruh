@@ -56,7 +56,7 @@ I'm **Leo** (aka **theAstroBruh**), a creative developer behind **Astro~Verse**.
   <tr>
     <td width="50%" align="center" valign="middle">
       <a href="https://theastrobruh.github.io/the.astro.academy/">
-        <img src="https://raw.githubusercontent.com/theastrobruh/the.astro.academy/main/public/icon.svg" alt="the.astro.academy" width="64" />
+        <img src="https://raw.githubusercontent.com/theastrobruh/the.astro.academy/main/src/assets/images/astro-academy-icon.svg" alt="the.astro.academy" width="64" />
       </a>
       <br/>
       <b>the.astro.academy</b>
